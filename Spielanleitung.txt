@@ -1,0 +1,627 @@
+RIFT  //  FREERIDE  4.6
+Snowboard und Freeski für Windows und WebGL 2
+───────────────────────────────────────────────────────────────────────────
+
+NEU IN VERSION 4.6
+
+Extrem       Neue Grafikstufe über „Ultra“ unter Einstellungen, Grafik.
+             Sonnenstrahlen im Dunst, glitzernde Schneekristalle, Felswände
+             mit Relief, plastische Wolken, Sternenhimmel mit Nordlicht,
+             Schneefahnen im Wind und deutlich mehr Pulverschnee. Im Browser
+             gibt es dieselbe Stufe ohne die Sonnenstrahlen.
+
+Drehungen    Neue Animation in der Luft. Der Fahrer holt mit den Schultern
+             aus, zieht sich zusammen, legt die Achse schräg, blickt zur
+             Landung und streckt sich zum Aufsetzen. Jeder Grab hat eine
+             eigene Haltung. Steuerung und Punkte sind unverändert.
+
+Eisenhorn    Die gelben Bäume sind durch verschneite Bergtannen ersetzt.
+
+VERSION 4.5
+
+Eisenhorn    M und 4 öffnen den komplett neuen Berg. Elf Abfahrten mit
+             zusammen 54,4 km führen von rostroten Felswänden durch einen
+             verschneiten Bergwald nach Erzbrück. Unterwegs liegen ein
+             altes Bergwerk, eine Staumauer, ein Viadukt mit Bergbahn und
+             ein Dorf. Eine Piste ist rot, die übrigen sind schwarz oder
+             Tiefschnee. Alle Pisten haben neue Zeitwertungen. Die Zeiten
+             der bisherigen Strecken bleiben in getrennten Dateien erhalten.
+             Snowpark, Big Air und der Solo-Slalom des alten Eisenhorns
+             entfallen. Parks gibt es am Polarlicht und auf Kazehana.
+
+Leistung     Auf allen Bergen mehr Bilder pro Sekunde. Ferne Bäume, ferne
+             Schneeflächen und der Schnee selbst brauchen weniger
+             Rechenarbeit.
+
+VERSION 4.4
+
+Kazehana     M und 3 öffnen die neue Karte mit zwölf Abfahrten. Die Wälder
+             sind lichter, die freien Schneefelder größer. Alle Pisten
+             haben neue Zeitwertungen und eigene Ghosts. Die Zeiten der
+             bisherigen Strecken bleiben in getrennten Dateien erhalten.
+
+VERSION 4.3
+
+Leistung     Mehr Bilder pro Sekunde bei unveränderter Grafik. Nahe Bäume
+             außerhalb des Bildausschnitts werden nicht mehr gezeichnet.
+             Liftkabinen, Waldbereiche und die Minikarte werden schneller
+             berechnet. Im Browser zeichnet die Anzeige weniger Einzelteile.
+
+VERSION 4.2
+
+Kronengrat   Drücke M und 5 und wähle 12 „Kronengrat“ im Frosttal.
+             Diese Double-Black-Diamond-Abfahrt beginnt auf 3.469 m über
+             den Tunneln des Passo Gemello. Fahre zwischen den roten Stangen
+             über den Grat. Bremse vor der Einfahrt in die Steilrinne.
+             Weiter unten kreuzt du zweimal die rote Piste Porta Rossa.
+             Im Zeitfahren und im Multiplayer-Rennen warten 28 Tore.
+
+VERSION 4.1
+
+Frosttal     Mit M und 5 erreichst du die überarbeiteten Abfahrten.
+             Auf der Buckelwelle markieren rote und türkise Fahnen
+             unterschiedliche Wellenfolgen. Die Mitte fährt sich ruhiger.
+             Im letzten Abschnitt folgt nach der Holzbrücke eine Wellenbahn.
+             In der Pulvermulde beginnt die Fahrt in einem offenen Kessel.
+             Sonnenmeer verbindet drei Lichtungen mit weiten Steilkurven.
+             Auf der Lärchenpirsch führt der Weg unter der Brücke hindurch
+             zur letzten Waldpassage. Die Schilder zeigen die Abzweige an.
+
+Stürze       Nach einem Aufprall über 30 km/h startest du in der Pistenmitte.
+             In Rennen bleibst du auf deiner Rennstrecke. Auch beim Blinken
+             kannst du erneut mit Hindernissen zusammenstoßen.
+
+Kamera       Die Kamera glättet kurze Wellen in allen Perspektiven.
+             Die Knie federn kleine Bodenwellen sichtbar ab.
+
+Zeitfahren   Für das umgebaute Frosttal beginnt die lokale Bestzeit mit
+             der ersten neuen Fahrt. Die alten Aufnahmen bleiben gespeichert.
+             Die übrigen Berge behalten ihre bisherigen Geisterfahrten.
+
+VERSION 4.0
+
+Frosttal     M drücken, dann 5. Elf lange Abfahrten, zwei Tunnel im
+             Passo Gemello und 37 Verbindungen führen nach Val di Brina.
+             Die Waldpassagen, Klippen und die Schanze kündigt das Spiel an.
+
+Zeitfahren   Im Hauptmenü „Zeitfahren“ öffnen. Mit Q und E den Berg wechseln,
+             mit W und S die Piste wählen, mit Leertaste bestätigen. Auf der
+             Karte kannst du die Strecke auch antippen. Auf dem Controller
+             mit LB/RB und Steuerkreuz wählen, mit A bestätigen.
+
+Dein Lauf    Wähle einen Fahrernamen und „Rennen starten“. Nach drei Sekunden
+             beginnt die Zeit zu laufen. Durchfahre die türkisen Tore in
+             Reihenfolge. Ein Fehlertor kostet fünf Sekunden, auch im Ziel.
+             Oben stehen die Gesamtzeit und die Strafen. T oder Steuerkreuz
+             unten startet von vorn. ESC öffnet die Pause. Teleport, eigener
+             Startpunkt, Zeitlupe und NPCs sind im Zeitfahren deaktiviert.
+
+Ghost        Bei der nächsten Fahrt auf derselben Piste zeigt dir der türkise
+             Fahrer deine schnellste Runde mit diesem Namen. Die Aufnahme
+             läuft in Fahrzeit. Der Vergleich am Tor enthält die Strafzeiten.
+             Bei großem Abstand oder direkter Überlagerung wird der Fahrer
+             ausgeblendet. Mit jeder schnelleren Zeit ersetzt du den Ghost.
+
+Bestenliste  „Lokal“ speichert pro Piste und Fahrername nur die beste
+             Gesamtzeit für Ski und Snowboard zusammen. Groß- und Klein-
+             schreibung machen keinen Unterschied. Nutze einen eigenen Namen.
+             Für einen Vergleich mit Freunden wähle vor dem Rennen „Server“.
+             Dann gehen Name, Gesamtzeit, Torfehler und Sportgerät an diesen
+             Webhost. Windows-Gäste tragen den Spiel-Link als Serveradresse
+             ein. Im Browser gilt die geöffnete Spielseite. Die gemeinsame
+             Liste bleibt auf dem Host erhalten. Der Ghost bleibt lokal und
+             ist im Browser an das Profil und die Webadresse gebunden.
+             Die Ergebnisse werden im Spiel ermittelt. Es gibt keine Konten
+             und keine unabhängige Überprüfung der gemeldeten Zeiten.
+
+VERSION 3.9
+
+Bremsen      S bremst etwas stärker. Halte S und drücke Q für mehr
+             Gewicht auf dem linken Fuß oder E für den rechten. Damit
+             ziehst du in einen leichten Bogen und behältst etwas mehr
+             Tempo. Du kannst während des Bremsens die Seite wechseln.
+Presses      Halte E für einen Nose Press oder Q für einen Tail Press.
+             A und D bleiben aktiv. Die Kurve wird dabei weiter und nur
+             das belastete Ende zieht eine Spur durch den Schnee.
+Landung      Setzt du schräg auf, zieht dich die Kante etwas in ihre
+             Richtung. Je schneller du fährst, desto kleiner der Effekt.
+             Quer zum Hang lenkst du etwas leichter ins Tal als bergauf.
+Sturz        Bei einem Aufprall über 30 km/h bleibst du nach dem Kippen
+             tief. Nach 0,72 Sekunden fährst du wieder. Die Figur blinkt
+             eine Sekunde lang. Das Blinken gibt keinen Kollisionsschutz.
+
+NEU SEIT VERSION 3.8
+
+Lenken       Mit A und D verlierst du beim Lenken einen Hauch mehr
+             Tempo. W hält dich in der Hocke. Mit S bremst du.
+Ego          Unter Einstellungen → Kamera → Ego siehst du die Ärmel
+             deines Outfits und die Handschuhe. Auf Ski schwingen die
+             Stöcke mit. Beim Absprung und Landen gleichen die Arme
+             deine Bewegung aus. Der Horizont bleibt ruhig.
+Waldsicht    „Licht“ lässt dich etwas durch nahe Nadeln und Schnee auf
+             den Zweigen sehen. „Offen“ verstärkt diesen Effekt.
+             „Normal“ zeigt dichte Zweige. Die Tannen bleiben gleich
+             groß und die Stämme in allen drei Stufen sichtbar.
+
+NEU SEIT VERSION 3.7
+
+Switch       Tippe Q oder E zweimal kurz vor dem Absprung an.
+             Du drehst das Board oder die Ski um 180° und fährst Switch.
+             Ein weiterer Doppeltipp bringt dich wieder nach vorn.
+Aufprall     Bis einschließlich 30 km/h verlierst du bei Kontakt Tempo
+             und gleitest leicht seitlich ab. Darüber stürzt du und
+             startest automatisch an einem sicheren Punkt. Es zählt die
+             Geschwindigkeit vor dem Aufprall, der Tacho rundet sie.
+Grafik       In dichten Wäldern und auf Schnee fällt weniger Rechenarbeit
+             an. Die Voreinstellung bleibt bei maximal 120 FPS.
+
+NEU SEIT VERSION 3.6
+
+Kamera       Die Einstellung „Standard“ zeigt die Fahrt von hinten.
+             Die Sicht folgt deiner Fahrtrichtung. Bei einem Flip oder
+             einer Rolle bleibt der Horizont ruhig.
+Schneefall   Mit zunehmendem Tempo ziehen kurze weiße Linien über die
+             Bildränder. Ohne Schneefall ist der Effekt ausgeschaltet.
+Felsentreppe M und 1 öffnen Alpenglühen. Wähle dort die Nummer 5.
+             Die frühere Stufenfolge ist einer Strecke mit überhöhten
+             Kurven und neun Felsbögen gewichen.
+
+NEU SEIT VERSION 3.5
+
+Halte S und dazu A oder D, um beim Bremsen einen Bogen zu fahren. Du kommst
+etwas später zum Stehen und rutschst dabei leicht zur gedrückten Seite. Nur
+mit S bremst du wie bisher geradeaus. Kurven nur mit A oder D kosten jetzt
+etwas mehr Tempo. Hältst du W dazu, bleibt das Tempo wie vorher.
+
+NEU SEIT VERSION 3.4
+
+Alpenglühen ist komplett neu. Elf Abfahrten mit zusammen 40,5 km schlängeln
+sich durch den Berg, kreuzen sich an 44 Stellen und sind über 44 Wege
+miteinander verbunden. Neu sind ein Hindernisparcours, eine Offroad-Strecke,
+eine Eis-Bobbahn und die Nordwand mit 81° Gefälle. Die Kamera kippt in
+steilen Wänden mit. Drücke M und dann 1, um den Berg zu öffnen.
+
+Windows und Webversion haben Version 4.6. Die Android-App bleibt auf 3.7.
+Multiplayer ist unter Windows und im Browser verfügbar.
+
+GEMEINSAM FAHREN
+
+Im normalen Freeride und im Zeitfahren fährst du allein und offline. Die
+Webversion lädt zuerst die Spieldateien vom PC. Erst beim Öffnen der
+Serverliste, Aufrufen der Server-Bestenliste oder bei Raumaktionen wird eine Verbindung
+zum Multiplayer-Server aufgebaut. Nutzt alle dieselbe Version. Windows 4.6
+und Web 4.6 passen auf allen fünf Bergen zusammen.
+
+1. Starte bei Bedarf Webhost/Start.cmd auf dem PC, der das Spiel hostet.
+   Teile den aktuellen HTTPS-Link aus Webhost/Adresse.txt mit Freunden.
+   Beim Neustart des Servers wechselt der Link. Der PC muss wach bleiben.
+
+2. Öffne im Hauptmenü „Multiplayer“. Gib dir einen Namen. Er bleibt
+   im lokalen Profil gespeichert. Im Browser gilt das pro Webadresse.
+   Der Browser verwendet automatisch den Server der Website. In RIFT.exe lässt du
+   auf dem Host-PC 127.0.0.1:8765 stehen. Auf anderen Windows-PCs fügst
+   du den ganzen HTTPS-Link in das Feld „Server“ ein.
+
+3. Wähle „Rennen“ oder „Freie Fahrt“. Öffne „Bergkarte“ und wähle Berg
+   und Piste in der Vorschau. „Übernehmen“ bestätigt den Einstieg.
+   Neue Räume sind öffentlich. Wähle „Privat“, um den Raum auszublenden.
+   Als Gastgeber kannst du die Sichtbarkeit in der Lobby ändern.
+
+   „Serverliste“ zeigt den Namen des Gastgebers, Berg und Einstieg,
+   Spielmodus, Belegung und den Ping zum gemeinsamen Server. Tippe auf
+   einen freien Eintrag. Du kannst einer laufenden freien Fahrt beitreten.
+   Bei laufenden Rennen wartest du auf die nächste Lobby.
+
+   Mit „Raum erstellen“ erhältst du einen sechsstelligen Code. Gäste geben
+   den Code auf der rechten Seite ein und wählen „Beitreten“. Am Gamepad
+   stellst du die Ziffern mit dem Steuerkreuz ein und bestätigst mit A.
+   Bei aktiver Touch-Steuerung gibt es ein Zahlenfeld. DEL löscht die
+   letzte Ziffer, C den ganzen Code.
+
+4. Zwei bis sechs Fahrer können mitmachen. Sobald alle Gäste „Bereit“
+   gewählt haben, drückt der Gastgeber „Runde starten“. Wenn alle Geräte
+   geladen haben, zählt das Spiel vier Sekunden herunter.
+
+Rennen       Fahre durch die türkisen Tore. Pro verpasstem Tor kommen
+             fünf Sekunden zur Zeit hinzu. Das Ergebnis enthält die
+             Strafen bereits. Unterwegs öffnet M, Esc, Start oder „Raum“
+             die Raumansicht. Die Rennzeit läuft dabei weiter.
+Freie Fahrt  Mit M, View oder „Karte“ kann jeder unabhängig von den
+             anderen eine Piste oder einen freien Punkt auf allen fünf
+             Bergen wählen. Auf der Karte siehst du die Positionen der
+             Mitspieler auf dem gewählten Berg. Mit Esc, Start oder „Raum“
+             öffnest du die Gruppe. „Neu einsetzen“ bringt dich zu deinem
+             letzten Einstieg. Im Rennen bleiben Teleports gesperrt.
+Nächste Runde  Der Gastgeber kann alle zurück in die Lobby holen.
+             Für einen anderen Kurs erstellt ihr einen neuen Raum.
+             Verlässt der Gastgeber den Raum, übernimmt der nächste
+             Fahrer. Der Webhost auf dem PC muss weiterlaufen.
+
+Online gibt es keine Zeitlupe oder computergesteuerten Fahrer. Die
+Mitspieler berühren sich nicht. Beide Gerätearten berechnen Physik,
+Tricks und Tore lokal. Die Rennen sind für Freundesgruppen gedacht,
+ohne Rangliste und ohne serverseitige Kontrolle der Fahrphysik.
+
+ANDROID UND WEB
+
+Android   Starte Android/Download-Start.cmd auf dem PC und scanne den Code
+          aus Download-QR.svg. Oder kopiere RIFT.apk auf dein Gerät.
+          Öffne die Datei und bestätige die Installation. Eine ältere
+          Version wird aktualisiert, dein Spielstand bleibt erhalten. Das Spiel läuft im Querformat.
+          Die APK unterstützt 64-Bit-ARM und x86-64 ab Android 7.
+Web       Öffne den Link aus Webhost/Adresse.txt. Benutze einen aktuellen
+          Browser mit WebGL 2 und aktiver Hardwarebeschleunigung. Drehe
+          dein Handy quer. Der erste Download kann länger dauern.
+PC        Öffne die Windows-Version direkt mit RIFT.exe.
+
+Touch kannst du rechts oben im Haupt- und Pausenmenü sowie in den
+Einstellungen umschalten. Auf Android ist es standardmäßig aktiv.
+Die Profile von Windows, Android und Browser sind voneinander unabhängig.
+Im Browser ist das Profil an die jeweilige Webadresse gebunden.
+
+TOUCH IM QUERFORMAT
+
+Linker Stick     Hoch für Hocke, runter zum Bremsen, seitlich zum Lenken.
+                 In der Luft kurz zentrieren. Dann seitlich für Spin,
+                 nach oben oder unten für Flip ziehen.
+Kante            Beim Lenken halten, um enger zu carven.
+Tail / Nose      Halten für einen Press. Zweimal schnell für Switch.
+Links / Rechts   Beim Bremsen wechseln die beiden Tasten ihre Funktion.
+                 Halte eine davon für mehr Gewicht auf diesem Fuß.
+Roll L / R       Im Flug rollen. Früh gegensteuern, um den Drehimpuls
+                 abzubauen.
+Sprung           Halten und loslassen. Im Flug nochmals für Grab drücken.
+                 Vorher Stickrichtung oder Roll L / R für Varianten wählen.
+Fokus            Im Flug für Zeitlupe halten.
+Karte / Pause    Oben antippen. Auf der Karte direkt die Piste oder
+                 einen Punkt im Gelände antippen.
+
+DEINE ERSTE ABFAHRT
+
+Öffne RIFT.exe. Wähle mit W oder S „Berg auswählen“ und bestätige mit der
+Leertaste. Auf Alpenglühen ist die blaue Abfahrt Sonnenalm schon gewählt.
+Bestätige mit der Leertaste. Du gleitest von selbst los. Wenn du W hältst,
+geht der Fahrer in die Hocke. Mit A und D fährst du Kurven.
+
+Probier auf der Sonnenalm eine weite Kurve mit D. Halte dabei E, um die
+Spitze zu belasten. Lass E los und vergleiche den Kurvenradius. Bremse
+dann mit S und halte zusätzlich Q. Der Fahrer verlagert sein Gewicht
+nach links. Wechsle zu E, während du S hältst, um nach rechts zu ziehen.
+Für einen stärkeren Bremsbogen drückst du S zusammen mit A oder D.
+
+Für das Solospiel unter Windows brauchst du weder Installation noch Internet.
+Das erste Laden und ein Bergwechsel können einige Sekunden dauern.
+
+
+FAHREN MIT ACHT TASTEN
+
+Am Boden                           Tastatur               Controller¹
+
+Schieben bei wenig Tempo / Hocke   W                      Linker Stick hoch
+Kante belasten / Kurve fahren      A oder D               Linker Stick ← →
+Querbremsen, zum Halten gedrückt   S                      Linker Stick runter
+Bremsen und zur Seite ziehen       S + A oder D           Stick schräg runter
+Gewicht links / rechts             S + Q oder E           Stick ↓ + LB oder RB
+Switch / 180° am Boden             2× Q oder 2× E         2× LB oder 2× RB
+Enger carven                       Shift + A oder D       B + linker Stick
+Nose Press / Tail Press            E / Q                  RB / LB oder X / Y
+Sprung laden, dann loslassen       Leertaste              A
+Pause mit Karte und Einstellungen  Q + E kurz halten      Start
+
+In der Luft                        Tastatur               Controller¹
+
+Frontflip / Backflip               W oder S               Rechter Stick ↑ ↓
+Spin links / rechts                A oder D               Rechter Stick ← →
+Free Air Roll links / rechts       Q oder E               Linker Stick ← →
+Fokus-Zeitlupe im Freeride         Shift halten           B halten
+Grab halten                        Leertaste erneut       Siehe unten
+
+¹ Controller nach Xbox-Layout. Im Menü mit Stick oder Steuerkreuz wählen,
+  mit A bestätigen und mit B zurückgehen. Vibration ist abschaltbar.
+
+Drücke für einen Press nur E oder Q und halte die Taste. Punkte gibt es
+beim Lösen, wenn du mehr als 0,44 Sekunden über 21,6 km/h gefahren bist.
+Bis zu 2,5 Sekunden zählen für die Wertung. Du kannst länger halten.
+Ein schneller Doppeltipp am Boden bleibt dem 180°-Wechsel vorbehalten.
+Bei einem Rail rastest du ein, wenn du es gerade und mit Tempo anfährst.
+Lenke leicht hinein, um quer zu grinden. Mit einem Sprung steigst du aus.
+
+
+DEINE ERSTE ROLLE
+
+Wähle auf dem Polarlicht K „Kickerkai“. Halte W bis zur ersten Schanze und
+bleibe geradeaus.
+Die Schanze hebt dich von selbst ab. Drücke erst jetzt Q oder E. Die
+Anzeige unten zeigt deine Lage. Wenn du fast einmal herum bist, lass los.
+Zum Abfangen drückst du in die Gegenrichtung. Plane dafür einen Moment
+ein. Bei voller Rollgeschwindigkeit dauert es etwa eine Viertelsekunde,
+bis die Gegenbewegung den Drehimpuls abgebaut hat. Der türkise Bogen
+zeigt die Richtung und Stärke der Rolle an. Die Schultern führen,
+Hüfte und Beine folgen, und vor der Landung öffnet sich die Haltung.
+
+Du kannst die Taste schon kurz vor dem Abheben drücken, dann beginnt der
+Trick sofort. Hältst du W schon länger für die Hocke, löst das keinen
+Frontflip aus. Lass W dafür los und drücke es neu. Drücke A oder D für
+einen Spin dazu. Alle drei Drehachsen lassen sich gleichzeitig steuern.
+
+Für einen Grab drückst du im Flug die passende Richtung und dann die
+Leertaste. Lass die Richtung wieder los. Solange du die Leertaste hältst,
+bleibt der Grab aktiv. Du kannst jetzt in jede Richtung weiterdrehen.
+
+Snowboard       Ski                Tastatur               Controller
+
+Indy            Safety             A + Leertaste          LB
+Melon           Mute               D + Leertaste          RB
+Nose            Nose               W + Leertaste          X
+Tail            Tail               S + Leertaste          Y
+Method          Japan              Q + Leertaste          LT
+Stalefish       Truck Driver       E + Leertaste          RT
+
+Mit Shift läuft die Zeit im Flug mit 40 % des normalen Tempos. Der türkise
+Balken zeigt die Reserve. Sie lädt sich am Boden wieder auf.
+
+LANDEHILFE
+
+Assist       Standard. Korrigiert kleine Fehler in den letzten rund
+             0,17 Sekunden. Wenn du verdreht oder kopfüber landest,
+             kannst du trotzdem stürzen.
+Automatik    Greift früher und kräftiger ein und richtet dich zur
+             nächsten passenden Landeposition aus.
+Aus          Beende alle Drehungen selbst. Drehungen und Grabs geben
+             35 % mehr Basispunkte.
+
+Die frühere Einstellung „An“ wird zu „Assist“. „Aus“ bleibt erhalten.
+Kleine Bodenwellen lösen keinen Sprung aus. Schanzen, Windkanten, echte
+Geländekanten und selbst ausgelöste Sprünge bleiben aktiv.
+
+
+MENÜS UND KARTE
+
+Q und E gleichzeitig etwa eine Drittelsekunde halten öffnet die Pause.
+Mit W und S wählst du einen Eintrag, mit A und D änderst du Einstellungen,
+mit Leertaste bestätigst du und mit Shift kommst du zurück. Unter
+„Einstellungen“ wechselst du zwischen Ski und Snowboard. Im Pausenmenü
+kannst du beim Freeride auf dem Boden einen Startpunkt zum Üben setzen.
+„Neu starten“ bringt dich zu diesem Punkt zurück.
+
+Wähle „Karte öffnen“. Q und E wechseln das Gebiet. W und S wählen eine
+Piste. Mit A oder D aktivierst du das freie Fadenkreuz. Verschiebe es mit
+W, A, S und D oder mit der Maus. Shift führt zurück zur Pistenliste.
+Leertaste startet am ausgewählten Ort, ebenso ein Klick auf die Karte.
+Auf dem Controller wechselst du mit LB / RB den Berg, wählst mit dem
+Steuerkreuz eine Piste oder bewegst mit dem linken Stick das Fadenkreuz.
+Mit X kannst du es feiner bewegen. A bestätigt den Teleport.
+
+Ein Teleport oder Neustart beginnt einen Lauf mit null Punkten. Bei
+Hindernissen, Schanzen oder direkt am Ende sucht das Spiel eine freie
+Stelle in der Nähe. Der Gipfel ist auf der Karte oben, das Tal unten.
+Auf dem Radar ist die Fahrtrichtung oben. Die orange Linie im Drift
+zeigt die Ausrichtung von Board oder Ski.
+
+
+POLARLICHT   /   LYNGEN, NORWEGEN   /   2.480 M
+
+B   Buckelpiste          Buckelwald       2,2 km   Westhang
+H   Halfpipe             Nordpipe         1,4 km   Westhang
+K   Kicker und Rails     Kickerkai        1,8 km   Westhang
+2   Blau                 Fjordblick       3,7 km   Nordvik
+3   Rot                  Birkenweg        3,9 km   Nordvik
+4   Schwarz              Rabenschlucht    4,4 km   Nordvik
+5   Schwarz              Klippenpfad      3,8 km   Osthang
+6   Double Black         Wolfszahn        3,5 km   Osthang
+7   Triple Black         Trollstigen      2,8 km   Osthang
+8   Tiefschnee           Schneefall       4,2 km   Nordvik
+9   Tiefschnee           Luchsgrund       3,6 km   Osthang
+
+Die orangefarbenen Pfeile warnen dich vor Engstellen. Bremse vor diesen
+Kurven. Auf Trollstigen bleiben teilweise nur 2,46 Meter Platz. Zwischen
+den Tannen liegen Felsen und Baumstämme. Fahre die längs liegenden
+Stämme wie Rails an. Im Funpark findest du sechs Buckelfelder, drei
+Halfpipe-Abschnitte, zehn Kicker und zehn Rails. Schräg in die Wand der
+Nordpipe zu fahren gibt dir Höhe, geradeaus fährst du durch die Mitte.
+
+ALPENGLÜHEN   /   ALPEN, SCHWEIZ   /   3.120 M
+
+1   Eis                  Gletscherzunge   3,9 km   Enzianmatt
+2   Tiefschnee           Staubtobel       4,4 km   Enzianmatt
+3   Blau                 Sonnenalm        4,3 km   Enzianmatt
+4   Rot, Talabfahrt      Murmeltal        4,3 km   Enzianmatt
+5   Double Black         Felsentreppe     3,9 km   Enzianmatt
+6   Double Black         Gamskante        4,2 km   Enzianmatt
+7   Triple Black         Adlersturz       3,9 km   Adlerboden
+8   Quadruple Black      Nordwand         3,4 km   Gamsalm
+9   Eis                  Eiskanal         2,7 km   Start auf halber Höhe
+10  Hindernisparcours    Alpin-Parcours   3,1 km   Start unter dem Gipfel
+11  Offroad, schwarz     Wildwechsel      2,5 km   Start auf halber Höhe
+
+Gletscherzunge   Breites Eis mit acht Gletscherspalten. Vor jeder Spalte
+                 hebt dich eine Kante ab. Nimm Tempo mit.
+Staubtobel       Unpräparierter Schnee mit Kissen und Abbrüchen.
+Sonnenalm        Weite Serpentinen und zwei Lawinengalerien.
+Murmeltal        Sehr viele Kurven, Wellen, Buckel und kurze Eisplatten.
+Felsentreppe     33 Kurven und neun Felsbögen mit Eiszapfen.
+Gamskante        Lange Steilhänge bis rund 48°.
+Adlersturz       Enge Rinnen mit bis zu 59° Gefälle.
+Nordwand         Rot-weiße Stangen führen zur Kante. Dahinter fällt die
+                 Wand mit 81° ab. Fährst du geradeaus, hält die Kante im
+                 Schnee. Springst du ab, fliegst du über fünf Sekunden.
+Eiskanal         Bobbahn mit hohen Eiswänden und leuchtenden Bögen.
+Alpin-Parcours   Über Stangen und Strohballen kannst du springen. Wände und
+                 Fässer musst du umfahren. Blaue Pfeile zeigen den Weg.
+Wildwechsel      Violette Fahnen markieren die Spur. Daneben stehen Bäume
+                 und Felsen. Quer liegende Stämme überspringst du.
+
+Grün gestrichelte Wege verbinden die Strecken. Auf Schildern mit der
+Aufschrift „Abkürzung“ steht, wohin dich eine Rampe bringt. Bleibst du an
+einer Hürde hängen, verlierst du Tempo. Triffst du sie schnell, stürzt du.
+Andere Fahrer meiden Nordwand, Parcours und Wildwechsel. Kicker und
+Halfpipes findest du am Polarlicht und auf Kazehana.
+
+Du kannst die Abfahrten verlassen, nach Abkürzungen suchen und pro Berg
+sechs goldene Rauten sammeln. 18 von 30 schalten „Gipfelgold“ frei.
+
+KAZEHANA   /   HONSHŪ, JAPAN
+
+Drücke M und dann 3 oder wähle den Reiter „Kazehana“. Von den Gipfeln
+bis zum Dorf Yukimura führen zwölf Abfahrten mit zusammen 57,8 Kilometern.
+An 21 Kreuzungen und über 37 Verbindungen kannst du die Strecke wechseln.
+
+ 1  Blau            Fuchspfad       4,7 km   Breite Bögen durch Lichtungen
+ 2  Rot             Tempelweg       4,8 km   Torii, Laternen und Pagoden
+ 3  Double Black    Drachenzahn     4,7 km   Grat mit 16-m-Klippensprung
+ 4  Double Black    Tengu-Kehren    5,2 km   Überhöhte Haarnadelkurven
+ 5  Schwarz         Rabenklamm      4,8 km   Schlucht unter drei Hängebrücken
+ 6  Tiefschnee      Schneegeist     4,7 km   Offene Kessel und Schneekissen
+ 7  Eis             Silberfluss     4,9 km   Gefrorener Fluss mit Eisnadeln
+ 8  Rot             Mondspiegel     4,7 km   Wechsel von Schnee und Eissee
+ 9  Snowpark        Koi-Park        4,5 km   Halfpipe und drei Kicker
+10  Offroad         Bambushain      5,0 km   Vier schmale Bambuspassagen
+11  Big Air         Himmelsbogen    4,7 km   Große Schanze und blaue Bögen
+12  Triple Black    Oni-Vulkan      5,0 km   Kraterrand und 23-m-Klippe
+
+Am Tempelweg leuchten die Laternen nach Sonnenuntergang. Probiere 20 Uhr.
+Auf dem Mondspiegel lenkst du am besten schon vor der Eisfläche ein.
+Nimm am Himmelsbogen gerade Anlauf und richte das Brett vor der Landung
+am Hang aus. Für das Zeitfahren bleibst du auf deiner gewählten Linie und
+passierst alle 40 Kontrolltore der Reihe nach.
+
+EISENHORN   /   ALPEN, ÖSTERREICH   /   2.960 M
+
+M öffnet die Karte direkt. Mit 4 oder Q / E wählst du das Eisenhorn. Elf
+Abfahrten mit zusammen 54,4 km enden in Erzbrück. An 18 Kreuzungen und
+über 25 Verbindungen kannst du die Strecke wechseln.
+
+ 1  Rot, Talabfahrt  Passstraße      5,0 km   Kehren, Viadukt und Dorfgasse
+ 2  Schwarz          Stahlkante      4,8 km   Weltcup-Abfahrt mit Zielstadion
+ 3  Schwarz          Moränenrinne    5,0 km   Rinne zwischen zwei Wällen
+ 4  Double Black     Arvenwald       5,1 km   Enge Waldpassagen, zwei Sprünge
+ 5  Tiefschnee       Lawinenzug      4,9 km   Weite Hänge, Lawinenverbauung
+ 6  Double Black     Erzstollen      5,1 km   Mitten durch das alte Bergwerk
+ 7  Double Black     Knochenmühle    4,8 km   Lange Buckelfelder
+ 8  Triple Black     Staumauer       4,9 km   Schwarzeis, dann von der Mauer
+ 9  Triple Black     Himmelsleiter   4,8 km   Felsstufen zum Springen
+10  Triple Black     Wächtengrat     4,9 km   Schmaler Grat über dem Abgrund
+11  Quadruple Black  Eisenrinne      5,1 km   Steilrinne, stellenweise 64°
+
+Beginne auf der Passstraße. Auf der Staumauer lenkst du am besten schon
+vor dem Stausee ein, auf dem Eis greifen die Kanten kaum. Hinter dem Tor
+in der Mauer geht es steil hinunter in die Schlucht. Am Wächtengrat und
+in der Eisenrinne bremst du vor jeder Kante. Andere Fahrer meiden
+Himmelsleiter, Wächtengrat und Eisenrinne.
+
+FROSTTAL   /   DOLOMITEN, ITALIEN   /   3.680 M
+
+Drücke während der Fahrt M und dann 5 oder wähle den Reiter „Frosttal“.
+Geh mit W oder S zu deiner Strecke und starte mit der Leertaste.
+
+Die Pisten ergeben zusammen 57,8 km. Zwei Gondelbahnen und drei
+Sessellifte führen über den Berg. Gelbgrüne Striche auf der Karte zeigen
+Verbindungen zwischen den Abfahrten. Die schmalen Wege und Kreuzungen
+verlangen im Zeitfahren einen frühen Blick auf die nächste Tormarkierung.
+
+ 1  Black Diamond    Lärchenpirsch    4,9 km   Sechs längere Waldpassagen
+ 2  Blau             Sonnenmeer       4,6 km   Weite Bögen und offene Almen
+ 3  Triple Black     Doppelfall       4,8 km   Zwei Klippen, steiler Tunnel
+ 4  Rot              Porta Rossa      4,7 km   240 m langer zweiter Tunnel
+ 5  Eis              Eispendel        4,9 km   Links, gerade, rechts, gerade
+ 6  Black Diamond    Nadelgrat        4,6 km   Meist nur 2,7 bis 3,9 m breit
+ 7  Black Diamond    Himmelsflug      4,8 km   Langer Anlauf, 54 m Schanze
+ 8  Triple Black     Zinnensturz      5,5 km   Eigener Gipfel mit Felsblöcken
+ 9  Tiefschnee       Pulvermulde      5,1 km   Pulverkessel und Schneekissen
+10  Buckelpiste      Buckelwelle      4,8 km   Doppellinien und Wellenfinale
+11  Double Black     Campanile        5,5 km   Kurven bis zum Glockenturm
+12  Double Black     Kronengrat       3,4 km   Gipfelgrat und Steilrinne
+
+Die beiden Klippen im Doppelfall haben jeweils eine 25 m hohe Stufe.
+Bei Himmelsflug die Schanze mittig anfahren. Beim Eispendel vor der Kurve
+Tempo abbauen und früh einlenken. Auf dem Zinnensturz musst du bereits
+weit oben den großen Felsblöcken ausweichen.
+
+ANDERE FAHRER
+
+Unter „Einstellungen“ → „Andere Fahrer“ kannst du 4, 8, 16, 24 oder
+40 Fahrer einstellen oder sie ganz abschalten. Die Voreinstellung ist 16.
+Sie verteilen sich auf die Pisten in deiner Nähe, schwingen, springen und
+fahren in ihrem eigenen Tempo. Die nächsten Fahrer hinterlassen Spuren.
+Du kannst gefahrlos durch sie hindurchfahren. Bäume und Felsen bleiben
+feste Hindernisse.
+
+GESCHWINDIGKEIT UND SCHNEE
+
+Die Gravitation beträgt 9,81 m/s². Der Hang, die Kanten, die Haltung und
+die Schneeart beeinflussen die Fahrt. Für entspanntes Gleiten bremst der
+Fahrer beim Loslassen der Tasten automatisch leicht ab. Schaltest du
+„Gleitbremse“ aus, rollst du freier und gewinnst bergab mehr Tempo.
+Im Zeitrennen ist die Gleitbremse aus. Auf langen geraden Abfahrten ist
+das erreichbare Tempo bei gleicher Haltung rund 40 % höher. Richtungswechsel
+brauchen bei hohem Tempo mehr Platz. Lass die Kante beim Wechsel kurz frei,
+dann belaste sie auf der anderen Seite. Shift erhöht den Kantendruck.
+
+An einer Bergwand zieht dich die Schwerkraft schräg nach unten zurück zur
+Piste. Ohne zu lenken bist du meist nach drei bis vier Sekunden wieder dort.
+Lenkst du dagegen an, bleibst du länger oben.
+
+An Kuppen hebst du auch ohne Sprungtaste ab, sobald die Schneeoberfläche
+stärker abfällt als deine Flugbahn. Für große Sprünge nimm Tempo mit.
+In der Luft drehen sich Board und Ski jetzt 24 % langsamer. Beginne früh
+mit der Rolle und öffne die Körperhaltung rechtzeitig vor dem Aufsetzen.
+
+Die Schneedecke verformt sich in deiner Nähe. Ski ziehen zwei Rinnen,
+das Board eine breitere Spur. Je stärker du querstellst, desto mehr
+Schnee schiebst du zur Seite. Alte Spuren werden nach und nach verdrängt.
+Beim Bergwechsel und Spielende werden die Spuren gelöscht.
+
+
+PUNKTE UND ZEITFAHREN
+
+Oben links stehen die gesicherten Punkte. Tricks, Grinds und
+Presses verlängern die Kombo und erhöhen den Multiplikator bis ×12.
+Nach 6,5 Sekunden am Boden oder im Ziel sind die Punkte sicher. Bei
+einem Sturz verlierst du nur die offene Kombo. Saubere Landungen geben
+20 % Bonus. Wiederholungen bringen weniger Punkte.
+
+Auf freiliegenden Felsflanken gleitest du leichter. Die Kante hält dort
+schlechter und der Bremsweg ist länger. „FELS ×0,75“ zeigt den Kontakt an.
+Startest oder landest du einen Trick auf Fels oder fährst einen Press
+darüber, zählt diese Aktion einmalig zu 75 %. Frühere Aktionen bleiben
+unverändert. Es gibt keinen dauerhaften Materialschaden.
+
+Rennen gegen die Uhr startest du im Hauptmenü unter „Zeitfahren“, auf jeder
+Piste aller fünf Berge. Mit Freunden fährst du sie im Multiplayer.
+
+
+ZUSÄTZLICHE DIREKTTASTEN
+
+M   Karte             Esc   Pause           H    Steuerung und Tricks
+C   Ausrüstung        R     Startpunkt      T    Neustart
+N   Radar             Tab   Anzeigen        F3   Bildrate
+F11 Vollbild          Rechte Maustaste ziehen    Umsehen
+Die Controller-Kurzbefehle findest du unter „Steuerung & Tricks“.
+
+
+BILD, LICHT UND SPIELSTAND
+
+Das FPS-Limit steht für neue Profile bei 120. Du kannst auch 90 oder 60
+wählen. Die tatsächliche Bildrate hängt von Szene, Bildschirm und Hardware
+ab. Android und Browser starten mit reduzierten Details und vier anderen
+Fahrern. Unter Windows gilt Folgendes. „Hoch“ rendert in nativer Auflösung mit vierfacher Kantenglättung und
+Umgebungsverdeckung. „Ultra“ nutzt 125 % der Bildschirmbreite und -höhe für
+die 3D-Szene. „Extrem“ zeigt zusätzlich Lichtstrahlen, Schneekristalle und
+plastische Wolken und braucht ungefähr die anderthalbfache Leistung von
+„Ultra“. „Ausgewogen“ und „Performance“ entlasten die Grafikkarte.
+
+Die Uhrzeit lässt sich in Viertelstunden einstellen. Ein Spieltag dauert
+5, 10, 20, 45 oder 90 echte Minuten. „Pausiert“ hält das Licht bei der
+gewählten Uhrzeit. Probiere Polarlicht um 23 Uhr und Kazehana um 17 Uhr.
+
+Deine Freeride-Rekorde, Rauten und Grafikoptionen bleiben erhalten.
+Das Zeitfahren hat pro Piste eigene Bestzeiten und Ghosts.
+Windows speichert sie im folgenden Ordner.
+
+%APPDATA%\Godot\app_userdata\RIFT Freeride\
+profile.cfg          Einstellungen, Punkte und gesammelte Rauten
+chrono_*             Bestzeiten und Geisterfahrten pro Piste
+
+Entwickelt mit Godot 4.5.1 und GDScript. Die Musik „Jetstream“ und die
+Fahrgeräusche wurden für dieses Spiel komponiert und synthetisiert.
+Die Lizenztexte von Godot und den Barlow-Schriften liegen in „Lizenzen“.
